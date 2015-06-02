@@ -15,3 +15,13 @@ This will download all the requirements to begin modding using Minecraft Forge.
 * You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download the BURLAP jar [here](http://burlap.cs.brown.edu/burlap.jar).  Put it in the forge/libs directory so that the gradle build sees the jar.
 * Once you have the BURLAP jar file, import it. This should resolve all the errors. 
 
+
+
+# Structure of BurlapCraft
+
+There will be a lot of BURLAP talk henceforth so this is a good time to go through a basic tutorial [here](http://burlap.cs.brown.edu/tutorials/index.html).
+
+* If you open Minecraft in your IDE, you should see a src/main sub directory within which you will find the com.kcaluru.burlapcraft package. This package contains all the java classes being used for the mod. The resources being used for the mod (for example: textures and names of user created blocks or items) are within the resources folder inside src/main. For the purpose of creating a new dungeon and solving it, you will not need to worry about the resources folder.
+* BurlapCraft.java is our base mod class that contains some basic mod information (like the name and version) and also contains the initialization events. The code within the initialization events gets executed when you run the mod.
+* Custom items and blocks that we created are stored in the item and block packages respectively. All the helper classes are within the helper package.
+* We are using a real and a simulated domain for the purpose of learning and planning respectively. We map the simulated domain to the real domain to run actions actual Minecraft for planning. MIGHT NEED TO EXPLAIN OUR DOMAIN, ACTIONS, ETC. CREATE A SEPARATE DOC FOR THIS? THIS PAGE IS VERY LENGTHY ALREADY. 
