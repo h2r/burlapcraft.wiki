@@ -18,7 +18,7 @@ This will download all the requirements to begin modding using Minecraft Forge.
 * Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
 * Once you acquaint yourself with the structure of the example mod, you can download the latest version of BurlapCraft by pressing the 'Download as zip' button at this link. After it has downloaded, extract its contents (if this folder is not called 'src', rename it to 'src').
 * Navigate to the forge folder and replace the src folder within it with the one you just downloaded. On refreshing or reopening Eclipse, you should see a new package for burlapcraft that contains all the java classes being used for the mod.
-* You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download the BURLAP jar [here](http://burlap.cs.brown.edu/burlap.jar).  Put it in the forge/libs directory so that the gredle build sees the jar.
+* You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download the BURLAP jar [here](http://burlap.cs.brown.edu/burlap.jar).  Put it in the forge/libs directory so that the gradle build sees the jar.
 * Once you have the BURLAP jar file, import it. This should resolve all the errors. 
 
 # Structure of BurlapCraft
