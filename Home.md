@@ -6,21 +6,22 @@ This post is aimed at guiding you through the process of getting set up with Bur
 
 # Installing BurlapCraft
 
- * You will need to get a copy of Forge source to setup your dev environment. You should get the recommended version of 1.7.10 [here](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html). After it has downloaded, extract its contents (rename this folder to forge for convenience).
-  * Fire up your terminal/command window and navigate to the forge folder using the 'cd' command.
-    Once you are within the forge folder in the terminal/command window, you will need to run 'gradlew setupDecompWorkspace --refresh-dependencies'. This will download all the requirements to begin modding using Minecraft Forge.
+* You will need to get a copy of Forge source to setup your dev environment. You should get the recommended version of 1.7.10 [here](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html). After it has downloaded, extract its contents (rename this folder to forge for convenience).
+* Fire up your terminal/command window and navigate to the forge folder using the 'cd' command.
+    Once you are within the forge folder in the terminal/command window, you will need to run the following command:
+    gradlew setupDecompWorkspace --refresh-dependencies
+This will download all the requirements to begin modding using Minecraft Forge.
 
-    If you are on Linux or Max OS, you should always use './gradlew' instead of 'gradlew'. If this does not work, you can retry after running 'chmod +x gradlew'.
-    This guide uses Eclipse because it is the general preference for an IDE within the Minecraft modding community.
-
-    Next, you will need to run 'gradlew eclipse' from within the forge folder.
+* If you are on Linux or Max OS, you should always use './gradlew' instead of 'gradlew'. If this does not work, you can retry after running 'chmod +x gradlew'.
+* This guide uses Eclipse because it is the general preference for an IDE within the Minecraft modding community.  To set up the eclipse development environment, run the following command from within the forge folder:
+     gradlew eclipse
     Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
-    Once you acquaint yourself with the structure of the example mod, you can download the latest version of BurlapCraft by pressing the 'Download as zip' button at this link. After it has downloaded, extract its contents (if this folder is not called 'src', rename it to 'src').
-    Navigate to the forge folder and replace the src folder within it with the one you just downloaded. On refreshing or reopening Eclipse, you should see a new package for burlapcraft that contains all the java classes being used for the mod.
-    You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download BURLAP here.
-    Once you have the BURLAP jar file, import it. This should resolve all the errors. 
+* Once you acquaint yourself with the structure of the example mod, you can download the latest version of BurlapCraft by pressing the 'Download as zip' button at this link. After it has downloaded, extract its contents (if this folder is not called 'src', rename it to 'src').
+* Navigate to the forge folder and replace the src folder within it with the one you just downloaded. On refreshing or reopening Eclipse, you should see a new package for burlapcraft that contains all the java classes being used for the mod.
+* You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download BURLAP here.
+* Once you have the BURLAP jar file, import it. This should resolve all the errors. 
 
-Structure of BurlapCraft
+# Structure of BurlapCraft
 
 There will be a lot of BURLAP talk henceforth so this is a good time to go through a basic tutorial here.
 
