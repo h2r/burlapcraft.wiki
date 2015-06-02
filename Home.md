@@ -15,7 +15,7 @@ This will download all the requirements to begin modding using Minecraft Forge.
 * If you are on Linux or Max OS, you should always use './gradlew' instead of 'gradlew'. If this does not work, you can retry after running 'chmod +x gradlew'.
 * This guide uses Eclipse because it is the general preference for an IDE within the Minecraft modding community.  To set up the eclipse development environment, run the following command from within the forge folder:
      gradlew eclipse
-    Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
+* Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
 * Once you acquaint yourself with the structure of the example mod, you can download the latest version of BurlapCraft by pressing the 'Download as zip' button at this link. After it has downloaded, extract its contents (if this folder is not called 'src', rename it to 'src').
 * Navigate to the forge folder and replace the src folder within it with the one you just downloaded. On refreshing or reopening Eclipse, you should see a new package for burlapcraft that contains all the java classes being used for the mod.
 * You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download BURLAP here.
@@ -23,30 +23,29 @@ This will download all the requirements to begin modding using Minecraft Forge.
 
 # Structure of BurlapCraft
 
-There will be a lot of BURLAP talk henceforth so this is a good time to go through a basic tutorial here.
+There will be a lot of BURLAP talk henceforth so this is a good time to go through a basic tutorial [here](http://burlap.cs.brown.edu/tutorials/index.html).
 
-    If you open Minecraft in your IDE, you should see a src/main sub directory within which you will find the com.kcaluru.burlapcraft package. This package contains all the java classes being used for the mod. The resources being used for the mod (for example: textures and names of user created blocks or items) are within the resources folder inside src/main. For the purpose of creating a new dungeon and solving it, you will not need to worry about the resources folder.
-    BurlapCraft.java is our base mod class that contains some basic mod information (like the name and version) and also contains the initialization events. The code within the initialization events gets executed when you run the mod.
-    Custom items and blocks that we created are stored in the item and block packages respectively. All the helper classes are within the helper package.
-    We are using a real and a simulated domain for the purpose of learning and planning respectively. We map the simulated domain to the real domain to run actions actual Minecraft for planning. MIGHT NEED TO EXPLAIN OUR DOMAIN, ACTIONS, ETC. CREATE A SEPARATE DOC FOR THIS? THIS PAGE IS VERY LENGTHY ALREADY. 
+* If you open Minecraft in your IDE, you should see a src/main sub directory within which you will find the com.kcaluru.burlapcraft package. This package contains all the java classes being used for the mod. The resources being used for the mod (for example: textures and names of user created blocks or items) are within the resources folder inside src/main. For the purpose of creating a new dungeon and solving it, you will not need to worry about the resources folder.
+* BurlapCraft.java is our base mod class that contains some basic mod information (like the name and version) and also contains the initialization events. The code within the initialization events gets executed when you run the mod.
+* Custom items and blocks that we created are stored in the item and block packages respectively. All the helper classes are within the helper package.
+* We are using a real and a simulated domain for the purpose of learning and planning respectively. We map the simulated domain to the real domain to run actions actual Minecraft for planning. MIGHT NEED TO EXPLAIN OUR DOMAIN, ACTIONS, ETC. CREATE A SEPARATE DOC FOR THIS? THIS PAGE IS VERY LENGTHY ALREADY. 
 
-Creating a Dungeon
-Setup
-
-    You can use any name for your dungeon. For the purpose of convenience within this guide, we are going to call it 'Bedrock'. Create a new class named 'DungeonGeneratorBedrock' within the dungeongenerator package. Copy over code from one of the other dungeon generators and fix the errors by renaming the class and the constructor.
-    The generate method creates the dungeon within Minecraft by setting a block at each (x, y, z) coordinate. We will modify this later.
-    Open the HandlerDungeonGeneration within the handler package. Create three new public static variables - BedrockX, BedrockY and BedrockZ.
-    Go down to the generateSurface method and initialize them to coordinates relative and close to the player coordinates. This will ensure that the dungeon renders as soon as the world is loaded because it is close to the player.
-    Call the generate method on a new instance of your DungeonGeneratorBedrock class and pass it the following parameters - world, random, BedrockX, BedrockY and BedrockZ. 
+# Creating a Dungeon
+* You can use any name for your dungeon. For the purpose of convenience within this guide, we are going to call it 'Bedrock'. Create a new class named 'DungeonGeneratorBedrock' within the dungeongenerator package. Copy over code from one of the other dungeon generators and fix the errors by renaming the class and the constructor.
+* The generate method creates the dungeon within Minecraft by setting a block at each (x, y, z) coordinate. We will modify this later.
+* Open the HandlerDungeonGeneration within the handler package. Create three new public static variables - BedrockX, BedrockY and BedrockZ.
+* Go down to the generateSurface method and initialize them to coordinates relative and close to the player coordinates. This will ensure that the dungeon renders as soon as the world is loaded because it is close to the player.
+* Call the generate method on a new instance of your DungeonGeneratorBedrock class and pass it the following parameters - world, random, BedrockX, BedrockY and BedrockZ. 
 
 If the dungeon you have in mind is very simple then you can just replace the code within generate with for-loops that set each block as you desire. You can skip ahead if used for-loops for generation.
 
-Generation
-For this section, you will need to download MCEdit from here and a Schematic Converter from here.
+# Generation
 
-    Once you have MCEdit, you have two options:
-        Create the structure in MCEdit itself (generally good for large landscapes).
-        Create the stucture in a Minecraft world and then export the schematic for it using MCEdit (generally good for smaller 'dungeon-sized' structures). 
+* For this section, you will need to download MCEdit from [here](http://www.mcedit.net/) and a Schematic Converter from [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/2193206-schematic-to-java-converter-for-modders).
+
+* Once you have MCEdit, you have two options:
+** Create the structure in MCEdit itself (generally good for large landscapes).
+** Create the stucture in a Minecraft world and then export the schematic for it using MCEdit (generally good for smaller 'dungeon-sized' structures). 
     Let us go ahead with option 2. Run Minecraft from Eclipse, create a new world in creative mode (name the world something you can identify easily) and create your structure manually.
     After creating your structure, you can close Minecraft. Go back to MCEdit and press the 'Load World' option. We are looking for the level.dat file of the world you just created. You should be able to find it in the eclipse/saves/(your world's name) subdirectory within the forge folder.
     Once you load the world, you need to select the dungeon structure you created from end to end and export it. Use the 'w-a-s-d' and 'i-j-k-l' keys in conjunction to navigate around the model of the world you are looking at. Press and hold the left mouse button and drag to select multiple blocks.
