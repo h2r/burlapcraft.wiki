@@ -2,6 +2,17 @@
     `gradlew build`
     `gradlew runClient`
 * Once Minecraft is running, create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod. 
+* Finder Dungeon.  The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
+  * First teleport to the dungeon:
+    `/tele finder`
+  * Run bread-first search planning.  This module uses a pre-defined model of the dungeon:
+     `/bfs`
+You should see the plan printed out on the console, and the agent should move and follow the plan.
+  * Run A-star planning.  This algorithm works similarly to BFS, using a pre-defined model ,but plans more quickly using a heuristic:
+     `/astar`
+  * Next try to learn a model.  This algorithm learns the transition and reward function for the dungeon using a tabular representation.
+     `/rmax`
+When you run it, you should see the agent begin moving around the dungeon. 
 * Teleport to the bridge dungeon by typing `tele bridge` in the Minecraft console (type 't' to get to the console).   The agent should teleport to a small dungeon with lava. 
 * Try the following approaches to solving the problem:
   * 
