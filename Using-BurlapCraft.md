@@ -6,7 +6,7 @@
 ./gradlew runClient
 ```
 * Once Minecraft is running, click on "Mods" and verify that BurlapCraft is listed and click "Done" once verified. Create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod.   If you look straight upwards from your spawn point, you should see them floating in the air. Depending on your system speed, you may need to wait for the dungeons to load before teleporting.
-* To enter commands, you will first need to press 't' to bring up a blank prompt, or press '/' to bring up a prompt with "/" already inserted. 
+* To enter commands, you will first need to press 't' to bring up a blank prompt, or press '/' to bring up a prompt with '/' already inserted. 
 * Finder Dungeon.  The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
   * First teleport to the dungeon:
     `/tele finder`
