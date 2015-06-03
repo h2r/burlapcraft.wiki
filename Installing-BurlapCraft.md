@@ -13,12 +13,10 @@ This will download all the requirements to begin modding using Minecraft Forge.
 * Once you acquaint yourself with the structure of the example mod, install BurlapCraft into the development workspace.  Because of the structure of gradle and Minecraft forge, we will create a new git repository and set BurlapCraft as a new remote:
   * Create a new git repository in the forge directory:
     `git init` .
-  * Then add the BurlapCraft as a new remote:
+  * Add BurlapCraft as a new remote:
     `git remote add origin https://github.com/h2r/burlapcraft`
-  * Finally pull in the BurlapCraft source code into your workspace:
-
-`git fetch --all`  and then overwrite the example code with BurlapCraft: 
-`git reset --hard origin/master`
+  * Fetch the BurlapCraft source code into your workspace:  `git fetch --all`
+  * Finally overwrite the example code with BurlapCraft:  `git reset --hard origin/master`
 At this point, you should be able to push, pull and edit code in the BurlapCraft repository.  
 
 
