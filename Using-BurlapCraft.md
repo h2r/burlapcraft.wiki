@@ -1,4 +1,4 @@
-* To test the MOD, start Minecraft by running the following command from the forge directory (created by following the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Installing-BurlapCraft)
+* To test the MOD, start Minecraft by running the following command from the forge directory (created by following the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Installing-BurlapCraft))
 ```
 ./gradlew build
 ```
