@@ -7,7 +7,7 @@
     `/tele finder`
   * Run bread-first search planning.  This module uses a pre-defined model of the dungeon:
      `/bfs`
-You should see the plan printed out on the console, and the agent should move and follow the plan.
+You should see the plan printed out on the console, and the agent should move and follow the plan to reach the cell adjacent to the yellow block.  If you move the agent around the cell, and rerun /bfs, it should move to the yellow block from wherever it is currently standing.
   * Run A-star planning.  This algorithm works similarly to BFS, using a pre-defined model ,but plans more quickly using a heuristic:
      `/astar`
   * Next try to learn a model.  This algorithm learns the transition and reward function for the dungeon using a tabular representation.
