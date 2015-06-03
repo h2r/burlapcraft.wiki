@@ -10,7 +10,7 @@ This will download all the requirements to begin modding using Minecraft Forge.
 * This guide uses Eclipse because it is the general preference for an IDE within the Minecraft modding community.  To set up the eclipse development environment, run the following command from within the forge folder:
      `gradlew eclipse`
 * Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
-* Once you acquaint yourself with the structure of the example mod, install BurlapCraft into the development workspace.  Because of the structure of gradle and Minecraft forge, we will create a new git repository and set BurlapCraft as a new remote:
+* Once you acquaint yourself with the structure of the example mod, install BurlapCraft into the development workspace by performing the following steps;  Because of the structure of gradle and Minecraft forge, we will create a new git repository and set BurlapCraft as a new remote:
   * Create a new git repository in the forge directory:
     `git init` .
   * Add BurlapCraft as a new remote:
