@@ -31,6 +31,10 @@ git fetch --all
 ```
 git reset --hard origin/master
 ```
+and tell git to set the upstream branch
+```
+git branch --set-upstream-to=origin/master master
+```
 At this point, you should be able to push, pull and edit code in the BurlapCraft repository.  
 
 
