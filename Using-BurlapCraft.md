@@ -1,12 +1,12 @@
 ### Getting Started
-* To test the MOD, start Minecraft by running the following command from the forge directory (created by following the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Installing-BurlapCraft))
+To test the MOD, start Minecraft by running the following command from the forge directory (created by following the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Installing-BurlapCraft))
 ```
 ./gradlew build
 ```
 ```
 ./gradlew runClient
 ```
-* Once Minecraft is running, click on "Mods" and verify that BurlapCraft is listed and click "Done" once verified. Create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod.   If you look straight upwards from your spawn point, you should see them floating in the air. Depending on your system speed, you may need to wait for the dungeons to load before teleporting.
+Once Minecraft is running, click on "Mods" and verify that BurlapCraft is listed and click "Done" once verified. Create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod.   If you look straight upwards from your spawn point, you should see them floating in the air. Depending on your system speed, you may need to wait for the dungeons to load before teleporting.
 
 ### Controls
 For those of us new to Minecraft, here are some basic controls.
@@ -18,17 +18,15 @@ For those of us new to Minecraft, here are some basic controls.
 * To enter commands, you will first need to press 't' to bring up a blank prompt, or press '/' to bring up a prompt with '/' already inserted.
 
 ### Finder Dungeon
-* The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
-  * First teleport to the dungeon:
-    `/tele finder`
-  * Run bread-first search planning.  This module uses a pre-defined model of the dungeon:
-     `/bfs`
-You should see the plan printed out on the console, and the agent should move and follow the plan to reach the cell adjacent to the yellow block.  If you move the agent around the cell, and rerun /bfs, it should move to the yellow block from wherever it is currently standing.
-  * Run A-star planning.  This algorithm works similarly to BFS, using a pre-defined model ,but plans more quickly using a heuristic:
-     `/astar`
-  * Next try to learn a model.  This algorithm learns the transition and reward function for the dungeon using a tabular representation.
-     `/rmax`
-When you run it, you should see the agent begin moving around the dungeon. 
+The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
+  * Teleport to the finder dungeon. Enter `/tele finder` or select the "Finder Wand" and right click.
+  * Leave the finder dungeon. To leave the finder dungeon at any time, select the "Escape Wand" and right click.
+  * Run bread-first search planning.  This module uses a pre-defined model of the dungeon. From within the finder dungeon, run `/bfs`. You should see the plan printed out on the console, and the agent should move and follow the plan to reach the cell adjacent to the yellow block.  If you move the agent around the cell, and rerun /bfs, it should move to the yellow block from wherever it is currently standing.
+  * Run A-star planning. This algorithm works similarly to BFS, using a pre-defined model, but plans more quickly using a heuristic. To run it, enter `/astar`.
+  * Next try to learn a model.  This algorithm learns the transition and reward function for the dungeon using a tabular representation. To run it, enter `/rmax`
+When you run it, you should see the agent begin moving around the dungeon.
+
+### Bridge Dungeon
 * Teleport to the bridge dungeon by typing `/tele bridge` in the Minecraft console.   The agent should teleport to a small dungeon with lava. 
 * Try the following approaches to solving the problem:
   * 
