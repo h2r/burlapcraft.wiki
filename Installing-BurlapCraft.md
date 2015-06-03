@@ -39,7 +39,9 @@ At this point, you should be able to push, pull and edit code in the BurlapCraft
 
 
 * You will see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download the BURLAP jar [here](http://burlap.cs.brown.edu/burlap.jar).  Put it in the forge/libs directory so that the gradle build sees the jar, creating forge/libs if necessary.
-* Once you have the BURLAP jar file, add it to Eclipse's class path; Right click on "Minecraft" in the Project Explorer, selecting "Properties"; Click on "Java Build Path" on the left hand side; Select the "Libraries" tab; Press "Add External JARs..."; Browse to and select the "burlap.jar" file; Click OK until done; Right click on "Minecraft" in the Project Explorer and select "Refresh". The errors should no longer be present. 
+* Once you have the BURLAP jar file, add it to Eclipse's class path; Right click on "Minecraft" in the Project Explorer, selecting "Properties"; Click on "Java Build Path" on the left hand side; Select the "Libraries" tab; Press "Add External JARs..."; Browse to and select the "burlap.jar" file; Click OK until done; Right click on "Minecraft" in the Project Explorer and select "Refresh". The errors should no longer be present.
+
+Now you should be ready to start [using BurlapCraft] (https://github.com/h2r/burlapcraft/wiki/Using-BurlapCraft).
 
 
 
