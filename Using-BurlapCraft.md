@@ -1,3 +1,4 @@
+### Getting Started
 * To test the MOD, start Minecraft by running the following command from the forge directory (created by following the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Installing-BurlapCraft))
 ```
 ./gradlew build
@@ -6,8 +7,18 @@
 ./gradlew runClient
 ```
 * Once Minecraft is running, click on "Mods" and verify that BurlapCraft is listed and click "Done" once verified. Create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod.   If you look straight upwards from your spawn point, you should see them floating in the air. Depending on your system speed, you may need to wait for the dungeons to load before teleporting.
-* To enter commands, you will first need to press 't' to bring up a blank prompt, or press '/' to bring up a prompt with '/' already inserted. 
-* Finder Dungeon.  The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
+
+### Controls
+For those of us new to Minecraft, here are some basic controls.
+* Use 'w', 'a', 's', and 'd' to move around in Cartesian coordinates.
+* 'Shift' crouches and 'Space' jumps.
+* Use the mouse to look around and change direction. 
+* Use the mouse wheel to change the item in your hand.
+* Left click to strike with the item in your hand. Right click to use the item's alternate ability.
+* To enter commands, you will first need to press 't' to bring up a blank prompt, or press '/' to bring up a prompt with '/' already inserted.
+
+### Finder Dungeon
+* The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
   * First teleport to the dungeon:
     `/tele finder`
   * Run bread-first search planning.  This module uses a pre-defined model of the dungeon:
