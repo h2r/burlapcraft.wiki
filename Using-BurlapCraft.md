@@ -1,9 +1,9 @@
 * To test the MOD, start Minecraft by running the following command from the forge directory (created by following the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Installing-BurlapCraft)
 ```
-./gradlew build
+gradlew build
 ```
 ```
-./gradlew runClient
+gradlew runClient
 ```
 * Once Minecraft is running, create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod.   If you look straight upwards from your spawn point, you should see them floating in the air. 
 * Finder Dungeon.  The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
