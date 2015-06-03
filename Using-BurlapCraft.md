@@ -5,7 +5,7 @@ gradlew build
 ```
 gradlew runClient
 ```
-* Once Minecraft is running, create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod. 
+* Once Minecraft is running, create a new world in Survival mode.  Enter the world.  The new world has several existing dungeons created by the mod.   If you look straight upwards from your spawn point, you should see them floating in the air. 
 * Finder Dungeon.  The finder dungeon is a grid-world where the agent needs to move around the world to achieve a goal.
   * First teleport to the dungeon:
     `/tele finder`
