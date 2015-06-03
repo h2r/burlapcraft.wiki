@@ -3,7 +3,9 @@ You will need to install Minecraft Forge. WikiHow has a [step-by-step tutorial](
 * You will need to get a copy of Forge source to setup your dev environment. You should get the recommended version of 1.7.10 [here](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html).  Make sure to get the zip file. After it has downloaded, extract its contents (rename this folder to forge for convenience).
 * Fire up your terminal/command window and navigate to the forge folder using the 'cd' command.
     Once you are within the forge folder in the terminal/command window, you will need to run the following command:
-    ```gradlew setupDecompWorkspace --refresh-dependencies```
+```
+gradlew setupDecompWorkspace --refresh-dependencies
+```
 This will download all the requirements to begin modding using Minecraft Forge.
 
 * If you are on Linux or Max OS, you should always use `./gradlew` instead of `gradlew`. If this does not work, you can retry after running `chmod +x gradlew`.
