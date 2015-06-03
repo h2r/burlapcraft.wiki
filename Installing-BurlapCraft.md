@@ -4,14 +4,14 @@ You will need to install Minecraft Forge. WikiHow has a [step-by-step tutorial](
 * Fire up your terminal/command window and navigate to the forge folder using the 'cd' command.
     Once you are within the forge folder in the terminal/command window, you will need to run the following command:
 ```
-gradlew setupDecompWorkspace --refresh-dependencies
+./gradlew setupDecompWorkspace --refresh-dependencies
 ```
 This will download all the requirements to begin modding using Minecraft Forge.
 
 * If you are on Linux or Max OS, you should always use `./gradlew` instead of `gradlew`. If this does not work, you can retry after running `chmod +x gradlew`.
 * This guide uses Eclipse because it is the general preference for an IDE within the Minecraft modding community.  To set up the eclipse development environment, run the following command from within the forge folder:
 ```
-gradlew eclipse
+./gradlew eclipse
 ```
 * Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
 * Once you acquaint yourself with the structure of the example mod, install BurlapCraft into the development workspace by performing the following steps;  Because of the structure of gradle and Minecraft forge, we will create a new git repository and set BurlapCraft as a new remote:
