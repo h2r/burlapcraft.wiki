@@ -1,4 +1,4 @@
-You will need to install Minecraft Forge. WikiHow has a [step-by-step tutorial](http://www.wikihow.com/Install-Minecraft-Forge) for installing Minecraft Forge and adding mods. Once you have Forge set up, you will need to drag the BurlapCraft jar file into the mods folder and you will be good to go. We recommend disabling other mods before trying BurlapCraft.
+You will need to install Minecraft Forge. WikiHow has a [step-by-step tutorial](http://www.wikihow.com/Install-Minecraft-Forge) for installing Minecraft Forge and adding mods. We recommend disabling other mods before trying BurlapCraft.
 
 * You will need to get a copy of Forge source to setup your dev environment. You should get the recommended version of 1.7.10 [here](http://files.minecraftforge.net/maven/net/minecraftforge/forge/index_1.7.10.html).  Make sure to get the zip file. After it has downloaded, extract its contents (rename this folder to forge for convenience).
 * Fire up your terminal/command window and navigate to the forge folder using the 'cd' command.
