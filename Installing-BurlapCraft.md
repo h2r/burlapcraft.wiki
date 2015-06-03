@@ -22,7 +22,7 @@ At this point, you should be able to push, pull and edit code in the BurlapCraft
 
 
 * Navigate to the forge folder and replace the src folder within it with the one you just downloaded. On refreshing or reopening Eclipse, you should see a new package for burlapcraft that contains all the java classes being used for the mod.
-* You might see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download the BURLAP jar [here](http://burlap.cs.brown.edu/burlap.jar).  Put it in the forge/libs directory so that the gradle build sees the jar.
+* You will see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. You can download the BURLAP jar [here](http://burlap.cs.brown.edu/burlap.jar).  Put it in the forge/libs directory so that the gradle build sees the jar.
 * Once you have the BURLAP jar file, import it. This should resolve all the errors. 
 
 
