@@ -28,10 +28,7 @@ At this point, you should be able to push, pull and edit code in the BurlapCraft
 
 
 # Structure of BurlapCraft
-
-There will be a lot of BURLAP talk henceforth so this is a good time to go through a basic tutorial [here](http://burlap.cs.brown.edu/tutorials/index.html).
-
 * If you open Minecraft in your IDE, you should see a src/main sub directory within which you will find the com.kcaluru.burlapcraft package. This package contains all the java classes being used for the mod. The resources being used for the mod (for example: textures and names of user created blocks or items) are within the resources folder inside src/main. For the purpose of creating a new dungeon and solving it, you will not need to worry about the resources folder.
 * BurlapCraft.java is our base mod class that contains some basic mod information (like the name and version) and also contains the initialization events. The code within the initialization events gets executed when you run the mod.
 * Custom items and blocks that we created are stored in the item and block packages respectively. All the helper classes are within the helper package.
-* We are using a real and a simulated domain for the purpose of learning and planning respectively. We map the simulated domain to the real domain to run actions actual Minecraft for planning. MIGHT NEED TO EXPLAIN OUR DOMAIN, ACTIONS, ETC. CREATE A SEPARATE DOC FOR THIS? THIS PAGE IS VERY LENGTHY ALREADY. 
+* We are using a real and a simulated domain for the purpose of learning and planning respectively. We map the simulated domain to the real domain to run actions actual Minecraft for planning.
