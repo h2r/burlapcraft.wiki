@@ -2,4 +2,4 @@
 
 [Installing BurlapCraft](Installing BurlapCraft)
 
-[Getting Started](Getting Started)
+[Using BurlapCrafpt](Using BurlapCrafpt)
