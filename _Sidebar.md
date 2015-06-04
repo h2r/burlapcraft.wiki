@@ -2,4 +2,6 @@
 
 [Installing BurlapCraft](Installing BurlapCraft)
 
-[Using BurlapCrafpt](Using BurlapCrafpt)
+[Using BurlapCraft](Using BurlapCraft)
+
+[Creating New Dungeons](Creating New Dungeons)
