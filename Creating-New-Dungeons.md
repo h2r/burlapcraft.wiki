@@ -1,14 +1,12 @@
-
-# Creating a Dungeon
 * You can use any name for your dungeon. For the purpose of convenience within this guide, we are going to call it 'Bedrock'. Create a new class named 'DungeonGeneratorBedrock' within the dungeongenerator package. Copy over code from one of the other dungeon generators and fix the errors by renaming the class and the constructor.
 * The generate method creates the dungeon within Minecraft by setting a block at each (x, y, z) coordinate. We will modify this later.
 * Open the HandlerDungeonGeneration within the handler package. Create three new public static variables - BedrockX, BedrockY and BedrockZ.
 * Go down to the generateSurface method and initialize them to coordinates relative and close to the player coordinates. This will ensure that the dungeon renders as soon as the world is loaded because it is close to the player.
 * Call the generate method on a new instance of your DungeonGeneratorBedrock class and pass it the following parameters - world, random, BedrockX, BedrockY and BedrockZ. 
 
-If the dungeon you have in mind is very simple then you can just replace the code within generate with for-loops that set each block as you desire. You can skip ahead if used for-loops for generation.
+If the dungeon you have in mind is very simple then you can just replace the code within generate with for-loops that set each block as you desire.  However you can also create the dungeon in Minecraft itself, and then automatically generate the Java code to create it within the mod.
 
-# Generation
+# Generation Using Minecraft
 
 * For this section, you will need to download MCEdit from [here](http://www.mcedit.net/) and a Schematic Converter from [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/2193206-schematic-to-java-converter-for-modders).
 
