@@ -24,7 +24,7 @@ The Grid dungeon is a grid-world where the agent needs to move around the world 
   * Teleport to the finder dungeon. Enter `/tele grid`.
   * Leave a dungeon. To leave a dungeon at any time, enter `/tele out`.
   * Run bread-first search planning.  This module uses a pre-defined model of the dungeon. From within the finder dungeon, run `/bfs`. You should see the plan printed out on the console, and the agent should move and follow the plan to reach the cell adjacent to the yellow block.  If you move the agent around the cell, and rerun /bfs, it should move to the yellow block from wherever it is currently standing.
-  * Run A-star planning. This algorithm works similarly to BFS, using a pre-defined model, but plans more quickly using a heuristic. To run it, enter `/astar`.
+  * Run A-star planning. This algorithm works similarly to BFS, using a pre-defined model, but incorporates a reward function that says "lava is bad". To run it, enter `/astar`. The default mode executes the algorithm in a closed-loop mode which will account for commands entered by the user and recover from errors online. To run in open-loop mode, enter `/astar open`; this plans once upon execution and will not account for input given by the user mid-execution.
   * Next try to learn a model.  This algorithm learns the transition and reward function for the dungeon using a tabular representation. To run it, enter `/rmax`
 When you run it, you should see the agent begin moving around the dungeon.
 
