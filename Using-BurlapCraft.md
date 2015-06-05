@@ -20,7 +20,7 @@ For those of us new to Minecraft, here are some basic controls.
 * To enter commands, you will first need to press 't' to bring up a blank prompt, or press '/' to bring up a prompt with '/' already inserted.
 
 ### Grid Dungeon
-The Grid dungeon is a grid-world where the agent needs to move around the world to achieve a goal.  The goal is marked with a gold block.  (Note:  If you spawned in a snowy Biome, you might not see the goal; just restart to get in a regular biome or wander around and clear the snow.)
+The Grid dungeon is a grid-world where the agent needs to move around the world to achieve a goal.  The goal is marked with a gold block.  (Note:  If you spawned in a snowy Biome, there are some bugs and planning will not work; just kill Minecraft, start over until you get one without snow.)
   * Teleport to the finder dungeon. Enter `/tele grid`.
   * Leave a dungeon. To leave a dungeon at any time, enter `/tele out`.
   * Run bread-first search planning.  This module uses a pre-defined model of the dungeon. From within the finder dungeon, run `/bfs`. You should see the plan printed out on the console, and the agent should move and follow the plan to reach the cell adjacent to the yellow block.  If you move the agent around the cell, and rerun /bfs, it should move to the yellow block from wherever it is currently standing.
