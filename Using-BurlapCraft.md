@@ -31,6 +31,7 @@ When you run it, you should see the agent begin moving around the dungeon.
 ### Bridge Dungeon
 * Teleport to the bridge dungeon by typing `/tele small_bridge` in the Minecraft console.   The agent should teleport to a small dungeon with lava.   Run `/astar` and the agent should approach the block, mine it, go to the trench, create a bridge with the mined block, and walk across the bridge to the goal.
 
-# Useful Commands
+### Useful Commands
 * If you want to test out the mod in Minecraft, you can build your mod and zip it into a .jar file by running `gradlew build` in your terminal/command window from within the forge folder. You can find the .jar file in the 'build/libs' subdirectory.
 * If you want to launch Minecraft with your mod installed, you can run `gradlew runClient` in your terminal/command window from within the forge folder. 
+* /checkState will print the current BURLAP state. 
