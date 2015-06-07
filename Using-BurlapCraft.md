@@ -28,5 +28,12 @@ The Grid dungeon is a grid-world where the agent needs to move around the world 
   * Next try to learn a model.  This algorithm learns the transition and reward function for the dungeon using a tabular representation. To run it, enter `/rmax`
 When you run it, you should see the agent begin moving around the dungeon.
 
+### Maze Dungeons
+Try your hand at a maze!
+  * Enter `/tele maze0` and you will be transported to the zeroth maze. This maze is easily solved with BFS or astar. Go ahead and give it a try! Both algorithms should take you to the golden goal block.
+  * It's also fun to watch from third person mode. Press F5 to have an out-of-body experience. If you press F5 some more, you can cycle back into first person mode.
+  * Now let's try the first maze. Enter `/tele maze1` to get there. This maze is similar to the zeroth but has some blocks in the way. Try to solve it as before. What happens? Nothing. Why? The state space has now exploded. Each block can be destroyed, collected, and potentially placed in many locations. There is not enough memory in the world to enumerate the configurations that could result.
+  * Fortunately, there is an elementary action prior that can prune the resulting search space down to a tractable size. Enter `/astar closed noplace` to tell the agent that it need not consider placing blocks when forming its plan. The agent should make its way to the goal block, destroying only those blocks that lie in its path. BFS should work, too.
+
 ### Bridge Dungeon
 * Teleport to the bridge dungeon by typing `/tele small_bridge` in the Minecraft console.   The agent should teleport to a small dungeon with lava.   Run `/astar` and the agent should approach the block, mine it, go to the trench, create a bridge with the mined block, and walk across the bridge to the goal.
