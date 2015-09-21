@@ -41,12 +41,4 @@ At this point, you should be able to push, pull and edit code in the BurlapCraft
 
 * You will see a lot of errors within the project. This is because you need to add the BURLAP java code library to your project to resolve the missing dependencies. To add it to Eclipse's class path; Right click on "Minecraft" in the Project Explorer, selecting "Properties"; Click on "Java Build Path" on the left hand side; Select the "Libraries" tab; Press "Add External JARs..."; Browse to and select the "burlap.jar" file; Click OK until done; Right click on "Minecraft" in the Project Explorer and select "Refresh". The errors should no longer be present.
 
-Now you should be ready to start [using BurlapCraft] (https://github.com/h2r/burlapcraft/wiki/Using-BurlapCraft).
-
-
-
-# Structure of BurlapCraft
-* If you open Minecraft in your IDE, you should see a src/main sub directory within which you will find the com.kcaluru.burlapcraft package. This package contains all the java classes being used for the mod. The resources being used for the mod (for example: textures and names of user created blocks or items) are within the resources folder inside src/main. For the purpose of creating a new dungeon and solving it, you will not need to worry about the resources folder.
-* BurlapCraft.java is our base mod class that contains some basic mod information (like the name and version) and also contains the initialization events. The code within the initialization events gets executed when you run the mod.
-* Custom items and blocks that we created are stored in the item and block packages respectively. All the helper classes are within the helper package.
-* We are using a real and a simulated domain for the purpose of learning and planning respectively. We map the simulated domain to the real domain to run actions in actual Minecraft for planning.
+Now you should be ready to start [developing in Burlapcraft] (https://github.com/h2r/burlapcraft/wiki/Using-BurlapCraft).
