@@ -1,5 +1,7 @@
 [Home](Home)
 
+[Trying BurlapCraft](Trying BurlapCraft)
+
 [Setting up BurlapCraft for development](Setting up BurlapCraft for development)
 
 [Developing Burlapcraft](Developing BurlapCraft)
