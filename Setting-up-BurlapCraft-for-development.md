@@ -11,7 +11,7 @@ This will download all the requirements to begin modding using Minecraft Forge.
 * If you are on Linux or Max OS, you should always use `./gradlew` instead of `gradlew`. If this does not work, you can retry after running `chmod +x gradlew`.
 * This guide uses Eclipse because it is the general preference for an IDE within the Minecraft modding community.  To set up the eclipse development environment, run the following command from within the forge folder:
 ```
-sudo ./gradlew eclipse
+./gradlew eclipse
 ```
 * Once Eclipse is setup, your forge folder should contain the code for the example mod and should be good to go. To look at the code for the example mod, open Eclipse using the eclipse subdirectory within the forge folder as your workspace.
 * You can also use IntelliJ as an IDE by importing the Gradle project. To do this go to File->Import Project. Then select the forge directory. Next choose Gradle project and point the Gradle project path to the build.gradle file. We recommend performing the remaining git and Gradle build instructions in this tutorial before creating the IntelliJ project.
