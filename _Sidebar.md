@@ -2,7 +2,7 @@
 
 [Trying BurlapCraft](Trying BurlapCraft)
 
-[Setting up BurlapCraft for development](Setting up development environment)
+[Setting up development environment](Setting up development environment)
 
 [Developing Burlapcraft](Developing BurlapCraft)
 
