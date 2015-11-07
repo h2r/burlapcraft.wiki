@@ -2,7 +2,7 @@
 Install Minecraft Forge version 1.7.10. WikiHow has a [step-by-step](http://www.wikihow.com/Install-Minecraft-Forge) tutorial for installing Minecraft Forge and adding mods. We recommend disabling other mods before trying BurlapCraft. We have tested these instructions on Ubuntu 14.04 and Mac; some version of them should work on other operating systems, but your mileage may vary. (We have been working with forge-1.7.10-10.13.3.1428-1.7.10-installer.jar.)
 
 ### Adding BurlapCraft
-Download this jar file and place it in the mods folder of your minecraft installation.
+Use the jar file built from this source and place it in the mods folder of your minecraft installation.
 To verify that the mod has been added, open Minecraft, select the 'forge' profile, press 'Play', click on 'Mods' and check to see if BurlapCraft is listed among the mods. If it is, you're all set!
 
 ### Creating a new World
