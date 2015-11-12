@@ -1,5 +1,5 @@
 This is BurlapCraft, a mod aimed at using [Minecraft](https://minecraft.net/) as a test bed for artificial intelligence by integrating with [BURLAP](http://burlap.cs.brown.edu), the Brown-UMBC Reinforcement Learning and Planning library.  BurlapCraft is built using BURLAP and [Minecraft Forge](www.minecraftforge.net), a Minecraft API that contains hooks into base Minecraft files. In the current release, the mod contains multiple dungeons, each with a specific goal that the agent needs to reach by maximizing its reward. We used BURLAP to use both planning algorithms (to solve the dungeon with a hard-coded model), reinforcement learning algorithms (to learn the model) and language learning from demonstration. We also provide instructions for creating new dungeons of your own within Minecraft. 
 
-To setup BurlapCraft for development, follow these [instructions](https://github.com/h2r/burlapcraft/wiki/Setting%20up%20development%20environment).
+To setup BurlapCraft on your machine, follow these [instructions](https://github.com/h2r/burlapcraft/wiki/Setting%20up%20development%20environment).
 
-To try BurlapCraft, follow the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Trying%20BurlapCraft).  
+To try BurlapCraft on Minecraft, follow the [installation instructions](https://github.com/h2r/burlapcraft/wiki/Trying%20BurlapCraft).  
