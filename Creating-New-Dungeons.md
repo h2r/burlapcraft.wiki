@@ -5,7 +5,7 @@
 
 To actually build the dungeon, you need to modify the generate method in the DungeonBedrock class. If the dungeon you have in mind is very simple then you can just replace the code within generate with for-loops that set each block as you desire (by calling world.setBlock).  However you can also create the dungeon in Minecraft itself, and then automatically generate the Java code to create it within the mod.
 
-# Generation Using Minecraft
+# Generation Using MCEdit
 
 * For this section, you will need to download MCEdit from [here](http://www.mcedit.net/) and a Schematic Converter from [here](http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-tools/2193206-schematic-to-java-converter-for-modders).
 
