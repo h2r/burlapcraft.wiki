@@ -39,6 +39,6 @@ git branch --set-upstream-to=origin/master master
 At this point, you should be able to push, pull and edit code in the BurlapCraft repository.  
 
 
-* If you see a lot of errors within the project, it's because you need to add the BURLAP java code library to your project to resolve the missing dependencies. To add it to Eclipse's class path; Right click on "Minecraft" in the Project Explorer, selecting "Properties"; Click on "Java Build Path" on the left hand side; Select the "Libraries" tab; Press "Add External JARs..."; Browse to and select the "burlap.jar" file; Click OK until done; Right click on "Minecraft" in the Project Explorer and select "Refresh". The errors should no longer be present.
+* If you see a lot of errors within the project, it's because you need to add the BURLAP java code library (burlap.jar) and the commands to tasks java code library (commandsToTasks.jar) to your project to resolve the missing dependencies. To add it to Eclipse's class path; Right click on "Minecraft" in the Project Explorer, selecting "Properties"; Click on "Java Build Path" on the left hand side; Select the "Libraries" tab; Press "Add External JARs..."; Browse to and select the "burlap.jar" file and the "commandsToTasks" file; Click OK until done; Right click on "Minecraft" in the Project Explorer and select "Refresh". The errors should no longer be present.
 
 Now you should be ready to start [developing Burlapcraft] (https://github.com/h2r/burlapcraft/wiki/Developing-Burlapcraft).
