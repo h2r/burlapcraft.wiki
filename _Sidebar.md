@@ -6,6 +6,6 @@
 
 [[Developing Burlapcraft|Developing BurlapCraft]]
 
-[[Useful Commands|Useful Commands]]
+[[Commands and Useage|Commands and Useage]]
 
 [[Creating New Dungeons|Creating New Dungeons]]
